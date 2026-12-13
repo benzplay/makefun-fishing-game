@@ -8,3 +8,5 @@ SUBMIT-READY.md
 out/
 out2/
 node_modules/
+usage-rows.jsonl
+bundle-dryrun.log
